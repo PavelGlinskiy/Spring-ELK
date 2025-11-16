@@ -1,14 +1,13 @@
-2024-12-03T09:50:30.901+03:00  INFO 85858 --- [main] com.example.Application                  : Starting Application using Java 22 with PID 85858 (/Users/artem/Downloads/spring-elk-hello-world/target/classes started by artem in /Users/artem/Downloads/spring-elk-hello-world)
-2024-12-03T09:50:30.902+03:00  INFO 85858 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
-2024-12-03T09:50:31.276+03:00  INFO 85858 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
-2024-12-03T09:50:31.281+03:00  INFO 85858 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2024-12-03T09:50:31.281+03:00  INFO 85858 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
-2024-12-03T09:50:31.313+03:00  INFO 85858 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2024-12-03T09:50:31.313+03:00  INFO 85858 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 394 ms
-2024-12-03T09:50:31.440+03:00  INFO 85858 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
-2024-12-03T09:50:31.443+03:00  INFO 85858 --- [main] com.example.Application                  : Started Application in 0.709 seconds (process running for 1.722)
-2024-12-03T09:50:37.050+03:00  INFO 85858 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2024-12-03T09:50:37.051+03:00  INFO 85858 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2024-12-03T09:50:37.053+03:00  INFO 85858 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-2024-12-03T09:50:37.070+03:00  INFO 85858 --- [http-nio-8080-exec-2] com.example.HelloWorldController         : Hello World endpoint was called
-2024-12-03T09:58:52.356+03:00  INFO 85858 --- [http-nio-8080-exec-4] com.example.HelloWorldController         : Hello World endpoint was called
+2025-11-16T13:36:22.241+03:00  INFO 20280 --- [main] com.example.Application                  : Starting Application using Java 17.0.12 with PID 20280 (D:\Pasha\EM\Spring-ELK\target\classes started by Pavel in D:\Pasha\EM\Spring-ELK)
+2025-11-16T13:36:22.252+03:00  INFO 20280 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-11-16T13:36:23.985+03:00  INFO 20280 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-11-16T13:36:24.000+03:00  INFO 20280 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-16T13:36:24.001+03:00  INFO 20280 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-11-16T13:36:24.123+03:00  INFO 20280 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-16T13:36:24.124+03:00  INFO 20280 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1709 ms
+2025-11-16T13:36:24.651+03:00  INFO 20280 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-11-16T13:36:24.658+03:00  INFO 20280 --- [main] com.example.Application                  : Started Application in 3.399 seconds (process running for 4.362)
+2025-11-16T13:36:54.172+03:00  INFO 20280 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-16T13:36:54.172+03:00  INFO 20280 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-16T13:36:54.173+03:00  INFO 20280 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-16T13:36:54.201+03:00  INFO 20280 --- [http-nio-8080-exec-1] com.example.HelloWorldController         : Hello World endpoint was called
