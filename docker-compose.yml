@@ -21,8 +21,8 @@ services:
     depends_on:
       - elasticsearch
     volumes:
-      - ./logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
-      - ./app.log:/usr/share/logstash/app.log:ro
+      - ./logstash/logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
+      - ./logs:/usr/share/logstash/logs:ro
     networks:
       - elk
 
